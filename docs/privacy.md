@@ -59,4 +59,4 @@ Agent Block validates GitHub webhook signatures, uses GitHub OAuth for identity 
 
 For privacy or security questions, contact the repository owner through the GitHub project:
 
-https://github.com/DarkEden-coding/Slop-Block
+https://github.com/ElliotScully/Slop-Block

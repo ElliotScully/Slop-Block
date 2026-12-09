@@ -43,7 +43,7 @@ The hosted deployment may experience downtime, GitHub API limitations, CAPTCHA p
 
 Agent Block processes GitHub and verification data as described in the Privacy Policy:
 
-https://github.com/DarkEden-coding/Slop-Block/blob/main/docs/privacy.md
+https://github.com/ElliotScully/Slop-Block/blob/main/docs/privacy.md
 
 By installing or using the app, you acknowledge that GitHub API/OAuth, GitHub webhooks, CAPTCHA providers, PostgreSQL, and deployment infrastructure may be involved in providing the service.
 
@@ -59,4 +59,4 @@ These terms may be updated as the app evolves. Continued use of Agent Block afte
 
 For questions, issues, or security concerns, use the GitHub repository:
 
-https://github.com/DarkEden-coding/Slop-Block
+https://github.com/ElliotScully/Slop-Block
